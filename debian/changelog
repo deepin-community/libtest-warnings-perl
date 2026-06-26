@@ -1,3 +1,40 @@
+libtest-warnings-perl (0.038-1) unstable; urgency=medium
+
+  * Team upload.
+  * Import upstream version 0.038.
+
+ -- gregor herrmann <gregoa@debian.org>  Fri, 07 Feb 2025 00:48:03 +0100
+
+libtest-warnings-perl (0.037-1) unstable; urgency=medium
+
+  * Team upload.
+  * Import upstream version 0.037.
+  * Declare compliance with Debian Policy 4.7.0.
+
+ -- gregor herrmann <gregoa@debian.org>  Sat, 11 Jan 2025 01:34:03 +0100
+
+libtest-warnings-perl (0.033-1) unstable; urgency=medium
+
+  * Team upload.
+  * Import upstream version 0.033.
+
+ -- gregor herrmann <gregoa@debian.org>  Sat, 27 Jan 2024 02:50:39 +0100
+
+libtest-warnings-perl (0.032-1) unstable; urgency=medium
+
+  * Team upload.
+  * Import upstream version 0.032.
+  * Declare compliance with Debian Policy 4.6.2.
+
+ -- gregor herrmann <gregoa@debian.org>  Wed, 04 Oct 2023 21:43:40 +0200
+
+libtest-warnings-perl (0.031-2) unstable; urgency=medium
+
+  [ Debian Janitor ]
+  * Apply multi-arch hints. + libtest-warnings-perl: Add Multi-Arch: foreign.
+
+ -- Jelmer Vernooĳ <jelmer@debian.org>  Thu, 13 Oct 2022 16:12:27 +0100
+
 libtest-warnings-perl (0.031-1) unstable; urgency=medium
 
   * Team upload.
